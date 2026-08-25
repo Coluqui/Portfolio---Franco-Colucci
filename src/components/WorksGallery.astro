@@ -39,10 +39,15 @@ const companyColors = {
                 ))}
               </div>
             </div>
-            <h3 class="project-card-title">{group.client}</h3>
-            <p class="project-card-meta">
-              {group.categories.map((cat) => w.categoryLabels[cat]).join(', ')}
-            </p>
+            <div class="project-card-footer">
+              <div>
+                <h3 class="project-card-title">{group.client}</h3>
+                <p class="project-card-meta">
+                  {group.categories.map((cat) => w.categoryLabels[cat]).join(', ')}
+                </p>
+              </div>
+              <span class="project-card-arrow" aria-hidden="true">→</span>
+            </div>
           </a>
         );
       })}
