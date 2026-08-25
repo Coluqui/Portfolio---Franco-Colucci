@@ -15,11 +15,28 @@
     "availabilityBadge": "Disponible para nuevas oportunidades",
     "name": "Franco Colucci",
     "role": "Digital Designer",
-    "bioLead": "¡Hola!",
-    "bio": "Mi nombre es Franco Colucci, soy de Mendoza, Argentina, y soy Diseñador Digital hace más de 5 años, y estos son mis últimos trabajos.",
+    "tagline": "Ayudo a marcas e instituciones a comunicar con claridad a través del diseño digital y gráfico.",
     "photoSrc": "/franco-photo.png",
     "cvButton": "Descargar CV",
-    "cvNote": "PDF · última actualización pendiente",
+    "cvNote": "PDF · última actualización pendiente"
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "bioLead": "¡Hola!",
+    "bio": "Mi nombre es Franco Colucci, soy de Mendoza, Argentina, y soy Diseñador Digital hace más de 5 años. Combino sensibilidad visual con atención al detalle para crear piezas que comunican con claridad y funcionan.",
+    "toolsTitle": "Herramientas",
+    "tools": [
+      "Illustrator",
+      "Photoshop",
+      "InDesign",
+      "Figma",
+      "WordPress",
+      "Canva",
+      "Affinity",
+      "IA generativa",
+      "Claude Code",
+      "Claude Design"
+    ],
     "languagesTitle": "Idiomas",
     "languages": [
       {
@@ -35,19 +52,6 @@
         "level": "Básico (A2)"
       }
     ],
-    "toolsTitle": "Herramientas",
-    "tools": [
-      "Illustrator",
-      "Photoshop",
-      "InDesign",
-      "Figma",
-      "WordPress",
-      "Canva",
-      "Affinity",
-      "IA generativa",
-      "Claude Code",
-      "Claude Design"
-    ],
     "skillsTitle": "Habilidades",
     "skills": [
       "Diseño para redes",
@@ -56,7 +60,11 @@
       "Web design",
       "Branding",
       "UX/UI"
-    ],
+    ]
+  },
+  "works": {
+    "title": "Mis trabajos",
+    "subtitle": "Una selección rápida de piezas diseñadas para distintas marcas y proyectos.",
     "companiesTitle": "Empresas y clientes",
     "companies": [
       "ISCAMEN",
@@ -65,11 +73,7 @@
       "Condimento",
       "RLB",
       "Interlink"
-    ]
-  },
-  "works": {
-    "title": "Mis trabajos",
-    "subtitle": "Una selección rápida de piezas diseñadas para distintas marcas y proyectos.",
+    ],
     "categoryLabels": {
       "redes": "Redes sociales",
       "ads": "Publicidad digital",

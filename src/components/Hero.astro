@@ -7,20 +7,6 @@ const initials = h.name
   .join('')
   .slice(0, 2)
   .toUpperCase();
-
-const toolIcons = {
-  Illustrator: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Arial, sans-serif" font-weight="800" font-size="17" fill="currentColor" text-anchor="middle">Ai</text></svg>`,
-  Photoshop: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Arial, sans-serif" font-weight="800" font-size="17" fill="currentColor" text-anchor="middle">Ps</text></svg>`,
-  InDesign: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Arial, sans-serif" font-weight="800" font-size="17" fill="currentColor" text-anchor="middle">Id</text></svg>`,
-  Figma: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M15 5a5 5 0 000 10h5V5h-5z"/><path d="M20 5h5a5 5 0 010 10h-5V5z"/><path d="M15 15h5v10h-5a5 5 0 010-10z"/><circle cx="25" cy="20" r="5"/><path d="M15 25a5 5 0 105 5v-5h-5z"/></g></svg>`,
-  WordPress: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Georgia, serif" font-weight="700" font-size="18" fill="currentColor" text-anchor="middle">W</text></svg>`,
-  Canva: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="currentColor" text-anchor="middle">Cv</text></svg>`,
-  Affinity: `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><text x="20" y="26.5" font-family="Arial, sans-serif" font-weight="800" font-size="17" fill="currentColor" text-anchor="middle">Af</text></svg>`,
-  'IA generativa': `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 8l2.2 7.8L30 18l-7.8 2.2L20 28l-2.2-7.8L10 18l7.8-2.2z" fill="currentColor"/></svg>`,
-  'Generative AI': `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 8l2.2 7.8L30 18l-7.8 2.2L20 28l-2.2-7.8L10 18l7.8-2.2z" fill="currentColor"/></svg>`,
-  'Claude Code': `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M15 14l-5 6 5 6M25 14l5 6-5 6M22 12l-4 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`,
-  'Claude Design': `<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M12 28l3-7 12-12 4 4-12 12-7 3z" fill="currentColor"/><circle cx="27" cy="13" r="2" fill="currentColor"/></svg>`,
-};
 ---
 
 <section class="hero" id="about">
@@ -32,21 +18,14 @@ const toolIcons = {
           {h.availabilityBadge}
         </span>
 
-        <h1 class="hero-name">{h.name}</h1>
-        <p class="hero-role">{h.role}</p>
-        <p class="hero-bio"><strong>{h.bioLead}</strong> {h.bio}</p>
+        <h1 class="hero-name">{h.role}</h1>
+        <p class="hero-tagline">{h.tagline}</p>
 
         <div class="hero-cv-row">
           <a class="btn-primary" href="/cv-franco-colucci.pdf" download>
             {h.cvButton}
           </a>
           <span class="cv-note">{h.cvNote}</span>
-        </div>
-
-        <div class="hero-tools-row">
-          {h.tools.map((tool) => (
-            <span class="hero-tool-icon" title={tool} aria-label={tool} set:html={toolIcons[tool]} />
-          ))}
         </div>
       </div>
 
