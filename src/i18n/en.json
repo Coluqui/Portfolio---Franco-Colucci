@@ -15,11 +15,28 @@
     "availabilityBadge": "Available for new opportunities",
     "name": "Franco Colucci",
     "role": "Digital Designer",
-    "bioLead": "Hi!",
-    "bio": "My name is Franco Colucci, I'm from Mendoza, Argentina, and I've been a Digital Designer for over 5 years, and these are some of my latest works.",
+    "tagline": "I help brands and institutions communicate clearly through digital and graphic design.",
     "photoSrc": "/franco-photo.png",
     "cvButton": "Download CV",
-    "cvNote": "PDF · last update pending",
+    "cvNote": "PDF · last update pending"
+  },
+  "about": {
+    "eyebrow": "About",
+    "bioLead": "Hi!",
+    "bio": "My name is Franco Colucci, I'm from Mendoza, Argentina, and I've been a Digital Designer for over 5 years. I combine visual craft with attention to detail to create pieces that communicate clearly and perform.",
+    "toolsTitle": "Tools",
+    "tools": [
+      "Illustrator",
+      "Photoshop",
+      "InDesign",
+      "Figma",
+      "WordPress",
+      "Canva",
+      "Affinity",
+      "Generative AI",
+      "Claude Code",
+      "Claude Design"
+    ],
     "languagesTitle": "Languages",
     "languages": [
       {
@@ -35,19 +52,6 @@
         "level": "Basic (A2)"
       }
     ],
-    "toolsTitle": "Tools",
-    "tools": [
-      "Illustrator",
-      "Photoshop",
-      "InDesign",
-      "Figma",
-      "WordPress",
-      "Canva",
-      "Affinity",
-      "Generative AI",
-      "Claude Code",
-      "Claude Design"
-    ],
     "skillsTitle": "Skills",
     "skills": [
       "Social media design",
@@ -56,7 +60,11 @@
       "Web design",
       "Branding",
       "UX/UI"
-    ],
+    ]
+  },
+  "works": {
+    "title": "My Works",
+    "subtitle": "A quick selection of pieces designed for different brands and projects.",
     "companiesTitle": "Companies & clients",
     "companies": [
       "ISCAMEN",
@@ -65,11 +73,7 @@
       "Condimento",
       "RLB",
       "Interlink"
-    ]
-  },
-  "works": {
-    "title": "My Works",
-    "subtitle": "A quick selection of pieces designed for different brands and projects.",
+    ],
     "categoryLabels": {
       "redes": "Social media",
       "ads": "Digital advertising",

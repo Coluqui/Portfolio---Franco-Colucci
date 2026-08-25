@@ -3,8 +3,8 @@ const { t } = Astro.props;
 const w = t.webs;
 ---
 
-<div class="webs-highlight">
-  <div class="wrap webs-highlight-inner">
+<div class="wrap">
+  <div class="webs-card">
     <h3>{w.title}</h3>
     <div class="webs-links">
       {w.items.map((item) => (
