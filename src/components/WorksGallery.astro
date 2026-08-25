@@ -5,10 +5,10 @@ const { t, locale } = Astro.props;
 const w = t.works;
 
 const companyTiles = {
-  iscamen: { logo: '/logos/iscamen.jpg', bg: '#2e4b3a', size: 'hero' },
+  iscamen: { logo: '/logos/iscamen.jpg', bg: '#ffffff', size: 'hero' },
   moondesk: { logo: '/logos/moondesk.jpg', bg: '#0096fa', size: 'large' },
   carpa: { logo: '/logos/carpa.jpg', bg: '#000000', size: 'small' },
-  condimento: { logo: '/logos/condimento.jpg', bg: '#e51e1d', size: 'small' },
+  condimento: { logo: '/logos/condimento.jpg', bg: '#e5261e', size: 'small' },
 };
 ---
 
@@ -91,7 +91,7 @@ const companyTiles = {
         timer = setInterval(function () {
           index = (index + 1) % slides.length;
           show(index);
-        }, 900);
+        }, 1800);
       });
 
       card.addEventListener('mouseleave', function () {
