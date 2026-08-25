@@ -254,10 +254,6 @@
           {
             "src": "/proyectos/moondesk/18.jpg",
             "alt": "Pieza de diseño — MoonDesk"
-          },
-          {
-            "src": "/proyectos/moondesk/19.jpg",
-            "alt": "Pieza de diseño — MoonDesk"
           }
         ]
       },
@@ -333,6 +329,10 @@
           },
           {
             "src": "/proyectos/condimento/03.jpg",
+            "alt": "Pieza de diseño — Condimento"
+          },
+          {
+            "src": "/proyectos/condimento/04.jpg",
             "alt": "Pieza de diseño — Condimento"
           }
         ]
